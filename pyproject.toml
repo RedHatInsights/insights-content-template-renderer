@@ -20,7 +20,7 @@ classifiers = [
 
 requires-python = ">= 3.11"
 dependencies = [
-    "boto3==1.45.1",
+    "boto3==1.45.2",
     "dot-js-py==2.0.0",
     "fastapi==0.168.1",
     "prometheus_fastapi_instrumentator==8.1.1",
@@ -28,7 +28,7 @@ dependencies = [
     "python-json-logger==4.2.0",
     "pythonmonkey==1.5.1",
     "sentry_sdk==3.1.0",
-    "uvicorn[standard]==0.57.0",
+    "uvicorn[standard]==0.58.0",
     "watchtower==3.4.0"
 ]
 
