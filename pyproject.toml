@@ -20,9 +20,9 @@ classifiers = [
 
 requires-python = ">= 3.11"
 dependencies = [
-    "boto3==1.45.5",
+    "boto3==1.45.6",
     "dot-js-py==2.0.0",
-    "fastapi==0.168.3",
+    "fastapi==0.168.4",
     "prometheus_fastapi_instrumentator==8.1.1",
     "pydantic==2.14.4",
     "python-json-logger==4.2.0",
